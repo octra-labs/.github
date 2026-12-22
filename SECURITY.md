@@ -1,9 +1,8 @@
 # security
 
-report vulnerabilities privately. never in public issues, pull requests or discussions.
+report vulnerabilities privately via github security advisories (ghsa) only. never in public issues, pull requests, discussions, or by email.
 
 - github: security tab -> report a vulnerability
-- email: security@octra.org
 
 include the repo, commit or release, impact, and steps to reproduce.
 
